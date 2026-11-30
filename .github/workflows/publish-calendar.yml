@@ -59,3 +59,26 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+  
+  keep-alive:
+      name: Håll repository aktivt
+      if: github.event_name == 'schedule'
+      runs-on: ubuntu-latest
+      permissions:
+        contents: write
+      steps:
+        - uses: actions/checkout@v7
+          with:
+            ref: main
+  
+        - name: Månatlig keep-alive
+          run: |
+            if [ "$(date -u +%d)" = "01" ]; then
+              git config user.name "github-actions[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git commit --allow-empty -m "chore: monthly keep-alive"
+              git push origin main
+            else
+              echo "Ingen keep-alive behövs idag."
+            fi
+
