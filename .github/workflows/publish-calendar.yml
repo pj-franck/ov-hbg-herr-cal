@@ -7,6 +7,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "data/profixio.ics"
       - "src/**"
       - "site/**"
       - "tests/**"
@@ -32,7 +33,7 @@ jobs:
       - name: Kör tester
         run: python -m unittest discover -s tests -v
       - name: Skapa kalenderfil
-        run: PYTHONPATH=src python -m ov_hbg_herr_cal.generate --output site/ov-hemmamatcher.ics
+        run: PYTHONPATH=src python -m ov_hbg_herr_cal.generate --input-ics data/profixio.ics --output site/ov-hemmamatcher.ics
       - name: Paketera Pages-artifakt
         run: |
           tar \
