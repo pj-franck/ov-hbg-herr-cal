@@ -217,7 +217,22 @@ class ProfixioSource:
         try:
             with opener.open(request, timeout=self.timeout_seconds) as response:  # type: ignore[union-attr]
                 return response.read().decode("utf-8")
-        except (HTTPError, URLError, TimeoutError) as error:
+        except HTTPError as error:
+            # Log only selected diagnostic headers; never cookies or tokens.
+            headers = error.headers or {}
+            details = ", ".join(
+                f"{name}={str(headers[name])[:200]!r}"
+                for name in (
+                    "Server", "Date", "Content-Type", "Retry-After",
+                    "CF-Ray", "CF-Mitigated", "Via", "X-Request-ID",
+                )
+                if name in headers
+            )
+            raise SourceError(
+                f"Kunde inte hämta Profixios spelschema: {error}; "
+                f"URL: {url}; HTTP-svarshuvuden: {details or 'saknas'}"
+            ) from error
+        except (URLError, TimeoutError) as error:
             raise SourceError(f"Kunde inte hämta Profixios spelschema: {error}") from error
 
     def _load_more(self, opener: object, snapshot: str, csrf_token: str) -> dict[str, object]:
