@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:teamcalendar
+NAME:OV Helsingborg HK - Handbollsligan herr
+X-WR-CALNAME:OV Helsingborg HK - Handbollsligan herr
+BEGIN:VTIMEZONE
+TZID:UTC
+BEGIN:STANDARD
+DTSTART:20251227T170000
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:pro-mce-32642832
+DTSTAMP:20261208T204844Z
+DTSTART:20260923T170000Z
+DTEND:20260923T173000Z
+SUMMARY:OV Helsingborg HK - Amo HK
+DESCRIPTION:OV Helsingborg HK Amo HK. Herrar - Handbollsligan herr\, Helsin
+ gborg Arena A
+URL:https://www.profixio.com/app/leagueid28137/match/32642832
+LOCATION:Helsingborg Arena A\, Helsingborg Arena A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642839
+DTSTAMP:20261208T204844Z
+DTSTART:20260926T140000Z
+DTEND:20260926T143000Z
+SUMMARY:HK Malmö - OV Helsingborg HK
+DESCRIPTION:HK Malmö OV Helsingborg HK. Herrar - Handbollsligan herr\, Bal
+ tiska Hallen
+URL:https://www.profixio.com/app/leagueid28137/match/32642839
+LOCATION:Baltiska Hallen\, Baltiska Hallen
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642846
+DTSTAMP:20261208T204844Z
+DTSTART:20261001T170000Z
+DTEND:20261001T173000Z
+SUMMARY:OV Helsingborg HK - Skånela IF
+DESCRIPTION:OV Helsingborg HK Skånela IF. Herrar - Handbollsligan herr\, I
+ drottens Hus Helsingborg
+URL:https://www.profixio.com/app/leagueid28137/match/32642846
+LOCATION:Idrottens Hus Helsingborg\, Idrottens Hus Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642852
+DTSTAMP:20261208T204844Z
+DTSTART:20261011T153000Z
+DTEND:20261011T160000Z
+SUMMARY:Hammarby IF HF - OV Helsingborg HK
+DESCRIPTION:Hammarby IF HF OV Helsingborg HK. Herrar - Handbollsligan herr\
+ , Eriksdalshallen Stora
+URL:https://www.profixio.com/app/leagueid28137/match/32642852
+LOCATION:Eriksdalshallen Stora\, Eriksdalshallen Stora
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642860
+DTSTAMP:20261208T204844Z
+DTSTART:20261015T170000Z
+DTEND:20261015T173000Z
+SUMMARY:OV Helsingborg HK - IFK Skövde HK
+DESCRIPTION:OV Helsingborg HK IFK Skövde HK. Herrar - Handbollsligan herr\
+ , Helsingborg Arena A
+URL:https://www.profixio.com/app/leagueid28137/match/32642860
+LOCATION:Helsingborg Arena A\, Helsingborg Arena A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642865
+DTSTAMP:20261208T204844Z
+DTSTART:20261204T180000Z
+DTEND:20261204T183000Z
+SUMMARY:IFK Kristianstad - OV Helsingborg HK
+DESCRIPTION:IFK Kristianstad OV Helsingborg HK. Herrar - Handbollsligan her
+ r\, Kristianstad Arena
+URL:https://www.profixio.com/app/leagueid28137/match/32642865
+LOCATION:Kristianstad Arena\, Kristianstad Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642873
+DTSTAMP:20261208T204844Z
+DTSTART:20261026T180000Z
+DTEND:20261026T183000Z
+SUMMARY:OV Helsingborg HK - IF Hallby HK
+DESCRIPTION:OV Helsingborg HK IF Hallby HK. Herrar - Handbollsligan herr\, 
+ Helsingborg Arena A
+URL:https://www.profixio.com/app/leagueid28137/match/32642873
+LOCATION:Helsingborg Arena A\, Helsingborg Arena A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642882
+DTSTAMP:20261208T204844Z
+DTSTART:20261029T180000Z
+DTEND:20261029T183000Z
+SUMMARY:Ystads IF HF - OV Helsingborg HK
+DESCRIPTION:Ystads IF HF OV Helsingborg HK. Herrar - Handbollsligan herr\, 
+ Ystad Arena
+URL:https://www.profixio.com/app/leagueid28137/match/32642882
+LOCATION:Ystad Arena\, Ystad Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642887
+DTSTAMP:20261208T204844Z
+DTSTART:20261101T150000Z
+DTEND:20261101T153000Z
+SUMMARY:OV Helsingborg HK - IK Sävehof
+DESCRIPTION:OV Helsingborg HK IK Sävehof. Herrar - Handbollsligan herr\, I
+ drottens Hus Helsingborg
+URL:https://www.profixio.com/app/leagueid28137/match/32642887
+LOCATION:Idrottens Hus Helsingborg\, Idrottens Hus Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642894
+DTSTAMP:20261208T204844Z
+DTSTART:20261111T190000Z
+DTEND:20261111T193000Z
+SUMMARY:Önnereds HK - OV Helsingborg HK
+DESCRIPTION:Önnereds HK OV Helsingborg HK. Herrar - Handbollsligan herr\, 
+ ÖHK-Hallen A
+URL:https://www.profixio.com/app/leagueid28137/match/32642894
+LOCATION:ÖHK-Hallen A\, ÖHK-Hallen A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642903
+DTSTAMP:20261208T204844Z
+DTSTART:20261114T150000Z
+DTEND:20261114T153000Z
+SUMMARY:Lugi HF - OV Helsingborg HK
+DESCRIPTION:Lugi HF OV Helsingborg HK. Herrar - Handbollsligan herr\, Sparb
+ anken Skåne Arena A
+URL:https://www.profixio.com/app/leagueid28137/match/32642903
+LOCATION:Sparbanken Skåne Arena A\, Sparbanken Skåne Arena A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642908
+DTSTAMP:20261208T204844Z
+DTSTART:20261120T180000Z
+DTEND:20261120T183000Z
+SUMMARY:OV Helsingborg HK - HF Karlskrona
+DESCRIPTION:OV Helsingborg HK HF Karlskrona. Herrar - Handbollsligan herr\,
+  Idrottens Hus Helsingborg
+URL:https://www.profixio.com/app/leagueid28137/match/32642908
+LOCATION:Idrottens Hus Helsingborg\, Idrottens Hus Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642915
+DTSTAMP:20261208T204844Z
+DTSTART:20261129T170000Z
+DTEND:20261129T173000Z
+SUMMARY:Alingsås HK - OV Helsingborg HK
+DESCRIPTION:Alingsås HK OV Helsingborg HK. Herrar - Handbollsligan herr\, 
+ Estrad Alingsås
+URL:https://www.profixio.com/app/leagueid28137/match/32642915
+LOCATION:Estrad Alingsås\, Estrad Alingsås
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642922
+DTSTAMP:20261208T204844Z
+DTSTART:20261208T180000Z
+DTEND:20261208T183000Z
+SUMMARY:OV Helsingborg HK - Alingsås HK
+DESCRIPTION:OV Helsingborg HK Alingsås HK. Herrar - Handbollsligan herr\, 
+ Helsingborg Arena A
+URL:https://www.profixio.com/app/leagueid28137/match/32642922
+LOCATION:Helsingborg Arena A\, Helsingborg Arena A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642928
+DTSTAMP:20261208T204844Z
+DTSTART:20261211T180000Z
+DTEND:20261211T183000Z
+SUMMARY:IFK Skövde HK - OV Helsingborg HK
+DESCRIPTION:IFK Skövde HK OV Helsingborg HK. Herrar - Handbollsligan herr\
+ , Arena Skövde
+URL:https://www.profixio.com/app/leagueid28137/match/32642928
+LOCATION:Arena Skövde\, Arena Skövde
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642937
+DTSTAMP:20261208T204844Z
+DTSTART:20261217T180000Z
+DTEND:20261217T183000Z
+SUMMARY:OV Helsingborg HK - HK Malmö
+DESCRIPTION:OV Helsingborg HK HK Malmö. Herrar - Handbollsligan herr\, Hel
+ singborg Arena A
+URL:https://www.profixio.com/app/leagueid28137/match/32642937
+LOCATION:Helsingborg Arena A\, Helsingborg Arena A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642939
+DTSTAMP:20261208T204844Z
+DTSTART:20261220T153000Z
+DTEND:20261220T160000Z
+SUMMARY:Skånela IF - OV Helsingborg HK
+DESCRIPTION:Skånela IF OV Helsingborg HK. Herrar - Handbollsligan herr\, V
+ ikingahallen A
+URL:https://www.profixio.com/app/leagueid28137/match/32642939
+LOCATION:Vikingahallen A\, Vikingahallen A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642950
+DTSTAMP:20261208T204844Z
+DTSTART:20261227T170000Z
+DTEND:20261227T173000Z
+SUMMARY:OV Helsingborg HK - Ystads IF HF
+DESCRIPTION:OV Helsingborg HK Ystads IF HF. Herrar - Handbollsligan herr\, 
+ Helsingborg Arena A
+URL:https://www.profixio.com/app/leagueid28137/match/32642950
+LOCATION:Helsingborg Arena A\, Helsingborg Arena A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642954
+DTSTAMP:20261208T204844Z
+DTSTART:20261230T180000Z
+DTEND:20261230T183000Z
+SUMMARY:HF Karlskrona - OV Helsingborg HK
+DESCRIPTION:HF Karlskrona OV Helsingborg HK. Herrar - Handbollsligan herr\,
+  Brinova Arena
+URL:https://www.profixio.com/app/leagueid28137/match/32642954
+LOCATION:Brinova Arena\, Brinova Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642964
+DTSTAMP:20261208T204844Z
+DTSTART:20270203T180000Z
+DTEND:20270203T183000Z
+SUMMARY:OV Helsingborg HK - IFK Kristianstad
+DESCRIPTION:OV Helsingborg HK IFK Kristianstad. Herrar - Handbollsligan her
+ r\, Helsingborg Arena A
+URL:https://www.profixio.com/app/leagueid28137/match/32642964
+LOCATION:Helsingborg Arena A\, Helsingborg Arena A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642969
+DTSTAMP:20261208T204844Z
+DTSTART:20270206T163000Z
+DTEND:20270206T170000Z
+SUMMARY:IF Hallby HK - OV Helsingborg HK
+DESCRIPTION:IF Hallby HK OV Helsingborg HK. Herrar - Handbollsligan herr\, 
+ Jönköpings Idrottshus Arenan
+URL:https://www.profixio.com/app/leagueid28137/match/32642969
+LOCATION:Jönköpings Idrottshus Arenan\, Jönköpings Idrottshus Arenan
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642979
+DTSTAMP:20261208T204844Z
+DTSTART:20270212T180000Z
+DTEND:20270212T183000Z
+SUMMARY:OV Helsingborg HK - Önnereds HK
+DESCRIPTION:OV Helsingborg HK Önnereds HK. Herrar - Handbollsligan herr\, 
+ Helsingborg Arena A
+URL:https://www.profixio.com/app/leagueid28137/match/32642979
+LOCATION:Helsingborg Arena A\, Helsingborg Arena A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642985
+DTSTAMP:20261208T204844Z
+DTSTART:20270218T180000Z
+DTEND:20270218T183000Z
+SUMMARY:OV Helsingborg HK - Lugi HF
+DESCRIPTION:OV Helsingborg HK Lugi HF. Herrar - Handbollsligan herr\, Helsi
+ ngborg Arena A
+URL:https://www.profixio.com/app/leagueid28137/match/32642985
+LOCATION:Helsingborg Arena A\, Helsingborg Arena A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32642991
+DTSTAMP:20261208T204844Z
+DTSTART:20270302T180000Z
+DTEND:20270302T183000Z
+SUMMARY:IK Sävehof - OV Helsingborg HK
+DESCRIPTION:IK Sävehof OV Helsingborg HK. Herrar - Handbollsligan herr\, P
+ artille Arena A
+URL:https://www.profixio.com/app/leagueid28137/match/32642991
+LOCATION:Partille Arena A\, Partille Arena A
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32643000
+DTSTAMP:20261208T204844Z
+DTSTART:20270305T180000Z
+DTEND:20270305T183000Z
+SUMMARY:OV Helsingborg HK - Hammarby IF HF
+DESCRIPTION:OV Helsingborg HK Hammarby IF HF. Herrar - Handbollsligan herr\
+ , Idrottens Hus Helsingborg
+URL:https://www.profixio.com/app/leagueid28137/match/32643000
+LOCATION:Idrottens Hus Helsingborg\, Idrottens Hus Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:pro-mce-32643002
+DTSTAMP:20261208T204844Z
+DTSTART:20270317T180000Z
+DTEND:20270317T183000Z
+SUMMARY:Amo HK - OV Helsingborg HK
+DESCRIPTION:Amo HK OV Helsingborg HK. Herrar - Handbollsligan herr\, Amokab
+ el Hallen
+URL:https://www.profixio.com/app/leagueid28137/match/32643002
+LOCATION:Amokabel Hallen\, Amokabel Hallen
+END:VEVENT
+END:VCALENDAR
